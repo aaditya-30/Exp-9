@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Database connection settings -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://bytexldb.com:5051/db_443r4884z</property>
+        <property name="hibernate.connection.username">user_443r4884z</property>
+        <property name="hibernate.connection.password">p443r4884z</property>
+
+        <!-- JDBC connection pool (optional) -->
+        <property name="hibernate.connection.pool_size">5</property>
+
+        <!-- SQL Dialect -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- Display SQL in console -->
+        <property name="show_sql">true</property>
+
+        <!-- Auto-create tables -->
+        <property name="hbm2ddl.auto">update</property>
+
+        <!-- Entity class mappings -->
+        <mapping class="com.example.springdi.StudentEntity"/>
+        <mapping class="com.example.springdi.Account"/>
+        <mapping class="com.example.springdi.TransactionRecord"/>
+
+    </session-factory>
+</hibernate-configuration>
